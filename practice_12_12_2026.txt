@@ -1,0 +1,79 @@
+   1:
+print('PyDev console: using IPython 9.19.1\n')
+
+import sys; print('Python %s on %s' % (sys.version, sys.platform))
+sys.path.extend(['G:\\4.130.2.25 ОФвЦОС\\БДСО\\Hugol'])
+   2: import numpy as np
+   3: x= np.arange(1,10)
+   4: np.__version__
+   5: np.array([1,2,3,4,5,6])
+   6: py_list = [3.14,4,2,3,4]
+   7: x1 = np.array(py_list)
+   8: np.array([1,2,3,4,5], dtype='float32')
+   9: np.array([range(i, i + 3) for i in [2,4,6]])
+  10: x2 = np.array([range(i, i + 3) for i in [2,4,6]])
+  11: np.zeros(10, dtype=int)
+  12: np.ones((3,5), dtype=float)
+  13: np.ones((3,5), dtype=float32)
+  14: np.full((3,5), 3.14)
+  15: np.arange(0,20,2)
+  16: np.linspace(0,1,5)
+  17: np,random.random((3,3))
+  18: np.random.random((3,3))
+  19: rng = np.random.default_rng(seed=42)
+  20: rng2 = np.random.default_rng(seed=42)
+  21: print(rng, rng2)
+  22: print(rng -rng2)
+  23: x3 = rng.random((3,3))
+  24: print(x3)
+  25: np.random.normal(0,1,(3,3))
+  26: np.random.normal(1,0.3,(3,3))
+  27: np.random.randin(0,10,(3,3))
+  28: np.random.randint(0,10,(3,3))
+  29: np.eye(3)
+  30: x4 = np.eye(3)
+  31: np.empty(3)
+  32: np.empty(3)
+  33: np.empty(3)
+  34: np.empty(3)
+  35: np.empty(3)
+  36: np.empty(3)
+  37:
+from fdb.ibase import int8_t
+
+np.arange(1,10, dtype=int8_t)
+  38:
+from fdb.ibase import int8_t
+
+x5 = np.arange(1,10, dtype=int8_t)
+  39: x5[0] =128
+  40: x5[0] =127
+  41:
+from pickletools import uint8
+
+from fdb.ibase import int8_t
+
+x5 = np.arange(1,10, dtype=uint8)
+  42:
+from pickletools import uint8
+
+from fdb.ibase import int8_t, uint8_t
+
+x5 = np.arange(1,10, dtype=uint8_t)
+  43:
+from pickletools import uint8
+
+x5 = np.arange(1,10, dtype=uint8_t)
+  44: x5[0]= 128
+  45: x5[0]= 256
+  46: x5[0]= 255
+  47: x5 =  np.arange(1, 10)
+  48: x5 =  np.arange(1, 10, dtype=complex)
+  49: x5[0] = (1+2j)
+  50: x5[1] = (5+1j)
+  51: y = x5[0]+ x5[1]
+  52: y = x5[0] * x5[1]
+  53: print(y)
+  54: print(In)
+  55: %notebook practice_12_12_2026.ipynb
+  56: %history -n -f practice_12_12_2026.ipynb
